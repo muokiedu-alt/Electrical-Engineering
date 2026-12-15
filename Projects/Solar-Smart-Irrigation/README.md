@@ -1,61 +1,72 @@
 # Solar Smart Water Management and Irrigation System
 
-## 1. Project Overview
+## Project Overview
 
-This project is a prototype of a solar-powered smart water management and automated irrigation system developed to demonstrate the application of renewable energy, embedded systems, sensors, and automation in agriculture.
+The Solar Smart Water Management and Irrigation System is a prototype designed to demonstrate automated irrigation, water-level monitoring, and solar energy utilization.
 
-The system monitors water levels and soil moisture to support efficient water usage and automated irrigation.
+The system uses Arduino-based control, sensors, and electronic components to monitor water availability and soil moisture, helping automate irrigation while promoting efficient water usage.
 
-## 2. Project Objectives
+## Project Objectives
 
-- Automate irrigation based on soil moisture conditions.
+- Automate irrigation based on soil moisture levels.
 - Monitor water levels in a storage tank.
-- Utilise solar energy as an alternative power source.
-- Demonstrate the integration of sensors, microcontrollers, and automated control systems.
-- Promote efficient water management in agriculture.
+- Control water pumping and distribution.
+- Demonstrate solar-powered energy utilization.
+- Implement an automated solar tracking mechanism.
 
-## 3. Hardware and Components
+## System Components
 
 - Arduino Mega 2560
 - HRC-SR04 ultrasonic sensor
 - Soil moisture sensor
-- 16x2 I2C LCD
+- 16x2 LCD with I2C interface
 - DC water pump
 - Electrically controlled water valve
-- LEDs for system status indication
-- 18V, 40W solar panel
+- LED indicators
+- Solar panel (18V, 40W)
 - 12V, 50Ah battery
-- DC motors for solar tracking
-- Light Dependent Resistors (LDRs)
-- Motor driver circuitry
+- LDR sensors
+- DC motors and motor driver circuitry
 
-## 4. System Operation
+## System Operation
 
-The irrigation controller uses an ultrasonic sensor to monitor the water level in the storage tank and a soil moisture sensor to determine soil conditions.
+The prototype consists of two separate Arduino-controlled systems:
 
-Based on the sensor readings, the Arduino controls the irrigation pump and water valve.
+**1. Water Management and Irrigation Controller**
 
-The solar tracking prototype uses LDR sensors to detect light intensity and DC motors to adjust the panel's orientation towards the stronger light source.
+Monitors tank water levels and soil moisture conditions, displays readings on an LCD, and controls the irrigation pump and water valve.
 
-## 5. Technologies and Skills Applied
+**2. Single-Axis Solar Tracking System**
+
+Uses LDR sensors to detect light intensity and DC motors to adjust the solar panel's position towards the direction of stronger sunlight.
+
+## Source Code
+
+The Arduino programs are available in the following folders:
+
+- [Solar Tracker Code](Source-Code/Solar-Tracker/)
+- [Water Management Code](Source-Code/Water-Management/)
+
+## Technical Documentation
+
+The project report is available here:
+
+[View Solar Tracker Project Report](Documentation/single%20axis%20solar%20tracker%20report.docx)
+
+## Project Skills Demonstrated
 
 - Arduino programming
 - Embedded systems
 - Sensor integration
-- Automated control systems
+- Automation and control systems
 - Solar energy applications
 - Motor control
-- Electronic circuit interfacing
-- Practical troubleshooting
+- Electronic interfacing
+- System testing and troubleshooting
 
-## 6. Project Status
+## Project Resources
 
-Developed as a practical engineering demonstration prototype.
-
-## 7. Project Documentation
-
-Photographs, circuit diagrams, source code, and additional technical documentation will be added to this repository as the project documentation progresses.
+This repository contains project photographs, Arduino source code, and technical documentation.
 
 ---
-
-**Focus Areas:** Renewable Energy | Embedded Systems | Agricultural Automation | Smart Irrigation | IoT
+**Project Category:** Electrical Engineering | Renewable Energy | Automation | Embedded Systems
