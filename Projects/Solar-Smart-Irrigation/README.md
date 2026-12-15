@@ -68,5 +68,6 @@ The project report is available here:
 
 This repository contains project photographs, Arduino source code, and technical documentation.
 ![Transistor and Relay Switching](solar%20smart%20irrigation%20system%20transistor%20and%20relay%20switching.jpeg)
+![Arduino Control](solar%20smart%20irrigation%20system%20arduino%20control.jpeg)
 ---
 **Project Category:** Electrical Engineering | Renewable Energy | Automation | Embedded Systems
