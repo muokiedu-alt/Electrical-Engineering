@@ -69,5 +69,10 @@ The project report is available here:
 This repository contains project photographs, Arduino source code, and technical documentation.
 ![Transistor and Relay Switching](solar%20smart%20irrigation%20system%20transistor%20and%20relay%20switching.jpeg)
 ![Arduino Control](solar%20smart%20irrigation%20system%20arduino%20control.jpeg)
+![Complete Prototype](solar%20smart%20irrigation%20system%20complete%20prototype%20setup.jpeg)
+![Arduino Control](solar%20smart%20irrigation%20system%20arduino%20control.jpeg)
+![Transistor and Relay Switching](solar%20smart%20irrigation%20system%20transistor%20and%20relay%20switching.jpeg)
+![LCD Screen Display](solar%20smart%20irrigation%20system%20lcd%20screen%20display.jpeg)
+![Ultrasonic Water-Level Sensor](solar%20smart%20irrigation%20system%20ultra%20sonic%20sensor%20for%20water%20level.jpeg)
 ---
 **Project Category:** Electrical Engineering | Renewable Energy | Automation | Embedded Systems
