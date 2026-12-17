@@ -83,9 +83,15 @@ The complete technical report, including the methodology, component selection, t
 
 [View Technical Project Report](Documentation/)
 
- Project Photographs
+## Project Photographs
 
-Photographs documenting the circuit construction, electronic components, connections and completed prototype are available in the Images folder.
+### Complete Water Level Indicator and Automatic Pump Controller
+
+![Completed Prototype](Images/Water%20Level%20Indicator%20and%20Automatic%20Pump%20Contoller%20complete.jpeg)
+
+### Water Level Indicator and Automatic Pump Controller
+
+![Project Setup](Images/Water%20Level%20Indicator%20and%20Automatic%20Pump%20Controller%20.jpeg)
 
 [View Project Photographs](Images/)
 
