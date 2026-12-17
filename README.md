@@ -26,7 +26,13 @@ Welcome to my Electrical Engineering portfolio. This repository documents my pra
 
 ## Projects and Practical Experience
 
-This repository will contain documentation, photographs, diagrams, and technical files relating to my engineering projects and practical work.
+## Projects
+
+### 1. Solar Smart Water Management and Irrigation System
+[View Project](Projects/Solar-Smart-Irrigation/README.md)
+
+### 2. Water Level Indicator and Automatic Pump Controller
+[View Project](Projects/Water-Level-Indicator-Automatic-Pump-Controller/README.md)
 
 ## Professional Development
 
