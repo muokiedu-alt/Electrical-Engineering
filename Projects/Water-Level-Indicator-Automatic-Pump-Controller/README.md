@@ -78,10 +78,10 @@ Minor LED glow caused by leakage current was observed during testing, but overal
 - Practical automation system development
 
  Project Documentation
+The complete technical report covers the project design, component selection, circuit construction, testing procedures, results, circuit diagram and bill of materials.
 
-The complete technical report, including the methodology, component selection, testing results, circuit diagram and bill of materials, is available in the Documentation folder.
+[View and Download the Complete Project Report](Documentation/Edwin%20Muoki%2013674%20Deep%2023%20M%20project%20write%20up%20final%20copy.docx)
 
-[View Technical Project Report](Documentation/)
 
 ## Project Photographs
 
